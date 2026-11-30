@@ -2,7 +2,7 @@
 
 Weekly fantasy football projections, rankings, start/sit and (soon) a trade analyzer.
 
-**Live site:** https://ndauten.github.io/projecto-site/
+**Live site:** https://nathandautenhahn.com/projecto-site/
 
 Built by [Nathan Dautenhahn](https://github.com/ndauten) as a hobby project. The numbers come from a projection model
 that beats raw points-per-game in backtests; this repository holds only the built page and the published results.
